@@ -1,0 +1,40 @@
+erDiagram
+    INDUSTRIES o|--o{ PRODUCTS : "industry; each product has zero or one industry"
+    PRODUCTS ||--o{ SECTOR_PRODUCT_MAP : "one product can have many sector links"
+    SECTORS ||--o{ SECTOR_PRODUCT_MAP : "one sector can have many product links"
+
+    INDUSTRIES {
+        CHAR4 isic4 PK
+        VARCHAR isic4_name
+        DECIMAL isic4_local_output_usd
+        DECIMAL isic4_imports_to_local_output_ratio
+        VARCHAR isic4_local_data_flag
+    }
+    PRODUCTS {
+        CHAR6 hs6 PK
+        VARCHAR hs_section
+        TEXT description
+        VARCHAR analysis_scope
+        DECIMAL imp_2022_usd
+        DECIMAL imp_2023_usd
+        DECIMAL imp_2024_usd
+        DECIMAL imp_2025_usd
+        DECIMAL exp_2022_usd
+        DECIMAL exp_2023_usd
+        DECIMAL exp_2024_usd
+        DECIMAL exp_2025_usd
+        DECIMAL imp_cagr_22_25_pct
+        DECIMAL export_import_ratio_2025
+        VARCHAR bn_hs6_main_supplier
+        DECIMAL bn_hs6_supplier_share_pct
+        TINYINT supplier_concentrated
+        CHAR4 isic4 FK "nullable"
+        TINYINT in_imc_guide
+    }
+    SECTORS {
+        VARCHAR sector_name PK
+    }
+    SECTOR_PRODUCT_MAP {
+        VARCHAR sector_name PK, FK
+        CHAR6 hs6_code PK, FK
+    }
