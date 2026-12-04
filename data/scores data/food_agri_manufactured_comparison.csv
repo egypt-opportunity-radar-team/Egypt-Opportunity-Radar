@@ -1,0 +1,4 @@
+size_tier,manufactured_n,food_agri_n,manufactured_median_cagr_pct,food_agri_median_cagr_pct,u_statistic,p_value,significant_at_05
+Big,248,248,0.0329033517,-2.1234266338,32682.0,0.22668494513689208,False
+Mid,314,314,-1.6337619510999999,-4.1122916421,53079.0,0.0962388480330308,False
+Small,253,253,-58.2808928061,-100.0,54047.0,1.4304849734762649e-49,True

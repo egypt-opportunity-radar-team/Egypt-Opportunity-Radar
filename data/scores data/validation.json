@@ -1,0 +1,22 @@
+{
+  "master_rows": 5268,
+  "manufactured_analysis_rows": 4278,
+  "food_agri_rows": 815,
+  "size_tier_counts": {
+    "Big": 2118,
+    "Mid": 1842,
+    "Small": 318
+  },
+  "export_weights_pct": {
+    "local_manufacturing": 45.0,
+    "export_track_record": 25.0,
+    "export_growth": 15.0,
+    "export_position": 15.0
+  },
+  "imputed_values": 2340,
+  "unresolved_values": 0,
+  "zero_values_preserved": true,
+  "sqlite_integrity": "ok",
+  "spearman_ratio": "export_import_ratio_4y",
+  "food_comparison": "all food/agri products matched to equal-count top-import manufactured products within each tier"
+}

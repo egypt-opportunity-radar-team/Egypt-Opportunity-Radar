@@ -1,0 +1,16 @@
+score_model,component,weight_pct
+Import Substitution,import_demand,30.0
+Import Substitution,local_manufacturing_output,20.0
+Import Substitution,local_production_share_proxy,10.0
+Import Substitution,import_share_recorded_trade,20.0
+Import Substitution,import_growth,10.0
+Import Substitution,supplier_risk,10.0
+Export Capability,local_manufacturing,45.0
+Export Capability,export_track_record,25.0
+Export Capability,export_growth,15.0
+Export Capability,export_position,15.0
+Evidence Confidence,source_reliability,30.0
+Evidence Confidence,mapping_reliability,30.0
+Evidence Confidence,evidence_directness,25.0
+Evidence Confidence,coverage_time_relevance,10.0
+Evidence Confidence,data_limitations,5.0

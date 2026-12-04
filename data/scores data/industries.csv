@@ -1,0 +1,108 @@
+isic4,isic4_name,isic4_local_output_usd,isic4_imports_to_local_output_ratio,isic4_local_data_flag
+1010,Processing/preserving of meat,2294136937.71,0.6709071802768571,ok
+1020,"Processing/preserving of fish, etc.",746779666.92,1.1780874666975194,ok
+1030,"Processing/preserving of fruit,vegetables",7100111154.38,0.2035387479016438,ok
+1040,Vegetable and animal oils and fats,3029326520.63,0.7766006721608675,ok
+1050,Dairy products,4245398097.3,0.19949196965406574,ok
+1061,Grain mill products,5544967881.94,0.008885544132450782,ok
+1071,Bakery products,10293007900.4,0.019976105816260917,ok
+1072,Sugar,1233247633.91,0.5062473235919156,ok
+1073,"Cocoa, chocolate and sugar confectionery",350119725.33,0.5068561200279061,ok
+1074,"Macaroni, noodles, couscous, etc.",2054376901.3,0.001544481615321986,ok
+1079,Other food products n.e.c.,2221629645.29,0.5095301712190811,ok
+1080,Prepared animal feeds,3623330680.22,0.09690342117067859,ok
+1101,"Distilling, rectifying and blending of spirits",0.0,,suspect_low_coverage
+1104,"Soft drinks,mineral waters,other bottled waters",3798039095.91,0.019986263392007687,ok
+1200,Tobacco products,1112027125.5,0.26671968390217116,ok
+1311,Preparation and spinning of textile fibres,706070145.38,2.1989226307131418,ok
+1312,Weaving of textiles,3320517557.38,0.3404445244954418,ok
+1391,Knitted and crocheted fabrics,617276220.67,0.9141118636070982,ok
+1392,"Made-up textile articles, except apparel",1303499542.78,0.04227009525871343,ok
+1393,Carpets and rugs,3055479776.81,0.00860244701781067,ok
+1399,Other textiles n.e.c.,87867897.75,3.452978580803704,ok
+1410,"Wearing apparel, except fur apparel",11858047066.31,0.017681473736994083,ok
+1430,Knitted and crocheted apparel,408441873.07,0.33444324053569546,ok
+1511,Tanning/dressing of leather; dressing of fur,3591202.11,2.274402879820095,ok
+1512,"Luggage,handbags,etc.;saddlery/harness",48552097.59,1.0710707806311277,ok
+1520,Footwear,292612790.25,0.38143615528439806,ok
+1610,Sawmilling and planing of wood,112891571.17,9.832802334537655,ok
+1621,Veneer sheets and wood-based panels,140917159.17,4.005850261074349,ok
+1622,Builders' carpentry and joinery,821019630.94,0.012812441902218957,ok
+1629,"Other wood products;articles of cork,straw",145431095.94,0.004304168836479443,ok
+1701,"Pulp, paper and paperboard",1666661767.79,1.1348993828382634,ok
+1702,Corrugated paper and paperboard,1429093512.12,0.09152688157471446,ok
+1709,Other articles of paper and paperboard,1712350122.22,0.0031646491191734075,ok
+1811,Printing,3197141133.11,0.05574383502320921,ok
+1910,Coke oven products,0.0,,suspect_low_coverage
+1920,Refined petroleum products,9685341556.48,0.5993098438467017,ok
+2011,Basic chemicals,2269731970.05,1.8120696307984754,ok
+2012,Fertilizers and nitrogen compounds,4565450235.61,0.06586898768853187,ok
+2013,Plastics and synthetic rubber in primary forms,1109912698.17,4.370952529766388,ok
+2022,"Paints,varnishes;printing ink and mastics",2156221771.41,0.32976277216050676,ok
+2023,"Soap,cleaning and cosmetic preparations",7039597184.73,0.07904014095649436,ok
+2029,Other chemical products n.e.c.,700948501.83,2.0476644943384197,ok
+2030,Man-made fibres,13086300.8,23.697140232096757,suspect_low_coverage
+2100,"Pharmaceuticals,medicinal chemicals, etc.",7014942772.42,0.5479625123277992,ok
+2211,Rubber tyres and tubes,474841107.08,1.0929987742058738,ok
+2219,Other rubber products,3783642836.51,0.05661750042258087,ok
+2220,Plastics products,6900769113.66,0.16310558287234644,ok
+2310,Glass and glass products,1056137411.31,0.1794818683696459,ok
+2392,Clay building materials,1407351676.5,0.004975105720137322,ok
+2393,Other porcelain and ceramic products,244121958.98,0.7328594197036457,ok
+2395,"Articles of concrete, cement and plaster",1535489548.49,0.002733850051358613,ok
+2396,"Cutting, shaping and finishing of stone",795073758.03,0.16747926643552438,ok
+2410,Basic iron and steel,9331285459.71,0.6068293632933164,ok
+2420,Basic precious and other non-ferrous metals,1053602665.76,2.6966497877418965,ok
+2511,Structural metal products,1306289315.22,0.2252274412360557,ok
+2512,"Tanks, reservoirs and containers of metal",133245372.34,0.6633894591584583,ok
+2513,"Steam generators, excl. hot water boilers",0.0,,suspect_low_coverage
+2593,"Cutlery, hand tools and general hardware",360811810.62,0.34387344624278915,ok
+2599,Other fabricated metal products n.e.c.,2935655111.81,0.5173089261247282,ok
+2610,Electronic components and boards,11973937.08,27.83207759849027,suspect_low_coverage
+2620,Computers and peripheral equipment,1025434.52,522.1331718128623,suspect_low_coverage
+2630,Communication equipment,1895497.74,911.2559161099289,suspect_low_coverage
+2640,Consumer electronics,1002037234.15,0.1715328089647316,ok
+2651,"Measuring/testing/navigating equipment,etc.",237777994.12,2.192023008693383,ok
+2652,Watches and clocks,2543826.89,12.689551275637312,suspect_low_coverage
+2660,"Irradiation/electromedical equipment,etc.",0.0,,suspect_low_coverage
+2670,Optical instruments and photographic equipment,5348019.14,16.892076161305585,suspect_low_coverage
+2680,Magnetic and optical media,0.0,,suspect_low_coverage
+2710,"Electric motors,generators,transformers,etc.",847998905.74,0.8729901355591813,ok
+2720,Batteries and accumulators,119112482.0,1.3403159144899692,ok
+2732,Other electronic and electric wires and cables,2936408370.18,0.12890360002917353,ok
+2733,Wiring devices,64890810.66,5.539442287081454,ok
+2740,Electric lighting equipment,416897379.26,0.4853291907570722,ok
+2750,Domestic appliances,3730385446.42,0.04528434779256336,ok
+2790,Other electrical equipment,497672080.61,1.4091902632259257,ok
+2811,"Engines/turbines,excl.aircraft,vehicle engines",0.0,,suspect_low_coverage
+2813,"Other pumps, compressors, taps and valves",74726240.52,15.394077420235245,suspect_low_coverage
+2814,"Bearings, gears, gearing and driving elements",19260760.01,10.492017193510527,suspect_low_coverage
+2815,"Ovens, furnaces and furnace burners",15634019.89,2.99761184843932,ok
+2816,Lifting and handling equipment,65487186.15,8.012191891695746,ok
+2817,"Office machinery, excl.computers,etc.",103796.5,2905.102555760551,suspect_low_coverage
+2818,Power-driven hand tools,0.0,,suspect_low_coverage
+2819,Other general-purpose machinery,2842651424.69,0.40987870201041704,ok
+2821,Agricultural and forestry machinery,25200953.59,6.972696716473736,ok
+2822,Metal-forming machinery and machine tools,32840977.71,4.709436969317318,ok
+2823,Machinery for metallurgy,0.0,,suspect_low_coverage
+2824,"Mining, quarrying and construction machinery",36093273.24,16.811344462866455,suspect_low_coverage
+2825,Food/beverage/tobacco processing machinery,10997592.19,8.568251717469805,ok
+2826,Textile/apparel/leather production machinery,312256.88,1360.4972134993473,suspect_low_coverage
+2829,Other special-purpose machinery,21731541.56,38.1663889253331,suspect_low_coverage
+2910,Motor vehicles,2744798107.24,0.9642727505894388,ok
+2920,"Automobile bodies, trailers and semi-trailers",99170504.5,0.7168062440985161,ok
+2930,Parts and accessories for motor vehicles,55521565.47,12.440816514264615,suspect_low_coverage
+3011,Building of ships and floating structures,11026347.87,8.111789052144244,ok
+3020,Railway locomotives and rolling stock,179176922.67,2.1490182683747507,ok
+3030,Air and spacecraft and related machinery,0.0,,suspect_low_coverage
+3091,Motorcycles,36939113.35,2.371255314849077,ok
+3092,Bicycles and invalid carriages,0.0,,suspect_low_coverage
+3099,Other transport equipment n.e.c.,1468516.2,5.607818426517869,ok
+3100,Furniture,9936710553.21,0.01700314690875442,ok
+3211,Jewellery and related articles,1685606857.04,0.25941161977939414,ok
+3212,Imitation jewellery and related articles,16790353.51,0.7042947730646083,ok
+3220,Musical instruments,0.0,,suspect_low_coverage
+3230,Sports goods,345969.69,108.883365378048,suspect_low_coverage
+3240,Games and toys,20231148.86,2.6181613435570363,ok
+3250,Medical and dental instruments and supplies,305620297.03,1.9795232550265285,ok
+3290,Other manufacturing n.e.c.,127291419.9,1.0283438293235663,ok
